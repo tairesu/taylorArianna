@@ -5,7 +5,8 @@ Client Gallery: [https://adobe.ly/3YWmplJ]
 
 ## Tech Stack:
 
-*   Python (Django)
+*   Python:Python 3.9.6
+*   Django=4.2.28
 *   Javascript
 *   HTML / CSS3
 *   Sqlite3
